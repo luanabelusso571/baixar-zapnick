@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<meta name="theme-color" content="#0b141a">
+<title>Baixar ZapNick para Android (APK Oficial)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body{background:#0b141a;color:#e9edef;line-height:1.5;padding:16px}
+.wrap{max-width:480px;margin:0 auto}
+
+/* CARD PRINCIPAL */
+.hero{background:#111b21;border:1px solid #222d34;border-radius:18px;padding:26px 20px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,0.35)}
+.logo{width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,#00a884,#1877f2);display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;color:#fff;margin:0 auto 14px auto;box-shadow:0 4px 14px rgba(0,168,132,0.35)}
+h1{font-size:24px;font-weight:800;color:#fff;letter-spacing:-0.4px}
+.sub{color:#8696a0;font-size:14px;margin:6px 0 16px 0}
+.badges{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.badge{background:#202c33;color:#00a884;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;border:1px solid #2a3942}
+
+/* BOTÃO DE DOWNLOAD */
+.btn-download{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 20px;background:#00a884;color:#ffffff;text-decoration:none;font-size:17px;font-weight:800;border-radius:14px;box-shadow:0 4px 16px rgba(0,168,132,0.4);transition:transform 0.15s}
+.btn-download:active{transform:scale(0.98)}
+.meta-apk{font-size:12px;color:#8696a0;margin-top:8px}
+
+.btn-sec{display:block;width:100%;padding:12px;margin-top:10px;background:#202c33;color:#e9edef;text-decoration:none;font-size:14px;font-weight:700;border-radius:12px;border:1px solid #2a3942;cursor:pointer}
+
+/* RECURSOS */
+.card{background:#111b21;border:1px solid #222d34;border-radius:16px;padding:18px;margin-top:14px}
+.card h2{font-size:16px;font-weight:700;color:#fff;margin-bottom:10px}
+.feat{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px;font-size:13.5px;color:#d1d7db}
+.feat:last-child{margin-bottom:0}
+.feat-ico{font-size:18px;line-height:1.2}
+
+/* PASSO A PASSO DE INSTALAÇÃO */
+.step{display:flex;gap:10px;margin-bottom:10px;font-size:13.5px;color:#d1d7db}
+.step-num{width:24px;height:24px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+
+.footer{text-align:center;font-size:12px;color:#8696a0;margin-top:18px;padding-bottom:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="logo">Z</div>
+    <h1>ZapNick</h1>
+    <p class="sub">Mensagens rápidas, salas fechadas, Lives ao vivo e alerta SOS com seu @apelido único.</p>
+
+    <div class="badges">
+      <span class="badge">✔ Android APK</span>
+      <span class="badge">✔ 100% Grátis</span>
+      <span class="badge" id="badge-versao">Versão Oficial</span>
+    </div>
+
+    <a id="link-apk" class="btn-download" href="https://github.com/luanabelusso571/sinallivre/releases/latest">
+      <span>⬇️ BAIXAR APK AGORA</span>
+    </a>
+    <div id="info-arquivo" class="meta-apk">Buscando versão mais recente...</div>
+
+    <button class="btn-sec" onclick="compartilharSite()">📤 Compartilhar Link de Download</button>
+  </div>
+
+  <div class="card">
+    <h2>📲 Como instalar no celular Android</h2>
+    <div class="step">
+      <div class="step-num">1</div>
+      <div>Toque no botão verde <b>Baixar APK Agora</b> acima.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div>Se o navegador perguntar se deseja baixar o arquivo, toque em <b>Fazer o download mesmo assim</b>.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div>Abra o arquivo baixado, toque em <b>Configurações &gt; Permitir desta fonte</b> (se solicitado) e toque em <b>Instalar</b>.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✨ O que tem no ZapNick</h2>
+    <div class="feat"><span class="feat-ico">💬</span><div><b>Chat sem número de telefone:</b> converse usando apenas seu <b>@apelido</b> exclusivo.</div></div>
+    <div class="feat"><span class="feat-ico">🏢</span><div><b>Salas e Grupos (#):</b> crie salas públicas ou protegidas por senha.</div></div>
+    <div class="feat"><span class="feat-ico">🎥</span><div><b>Lives ao Vivo &amp; Chamadas:</b> assista às transmissões da comunidade ou torne-se VIP para transmitir.</div></div>
+    <div class="feat"><span class="feat-ico">🚨</span><div><b>Emergência SOS &amp; SOS Mulher:</b> envio rápido de localização GPS em situações de risco.</div></div>
+  </div>
+
+  <div class="footer">ZapNick Oficial · Atualizado automaticamente</div>
+</div>
+
+<script>
+var REPO_GITHUB = "luanabelusso571/sinallivre";
+
+function carregarUltimoApk(){
+  var btn = document.getElementById("link-apk");
+  var info = document.getElementById("info-arquivo");
+  var badge = document.getElementById("badge-versao");
+
+  fetch("https://api.github.com/repos/" + REPO_GITHUB + "/releases/latest")
+    .then(function(r){ return r.json(); })
+    .then(function(data){
+      if(!data || !data.assets) throw new Error("Sem assets");
+      var apk = null;
+      for(var i=0; i<data.assets.length; i++){
+        if(data.assets[i].name && data.assets[i].name.toLowerCase().endsWith(".apk")){
+          apk = data.assets[i];
+          break;
+        }
+      }
+      if(apk && apk.browser_download_url){
+        btn.href = apk.browser_download_url;
+        btn.setAttribute("download", apk.name);
+        var mb = (apk.size / (1024 * 1024)).toFixed(1);
+        var dt = apk.updated_at ? new Date(apk.updated_at).toLocaleDateString("pt-BR") : "";
+        badge.innerText = data.tag_name || "Última Versão";
+        info.innerText = "Arquivo: " + apk.name + " (" + mb + " MB)" + (dt ? " · Atualizado em " + dt : "");
+      } else {
+        info.innerText = "Clique acima para abrir a página de download oficial.";
+      }
+    })
+    .catch(function(){
+      info.innerText = "Clique acima para baixar a última versão disponível.";
+    });
+}
+
+function compartilharSite(){
+  var url = window.location.href;
+  if(navigator.share){
+    navigator.share({
+      title: "Baixar ZapNick APK",
+      text: "Baixe agora o aplicativo ZapNick para Android:",
+      url: url
+    }).catch(function(){});
+  } else if(navigator.clipboard){
+    navigator.clipboard.writeText(url);
+    alert("Link copiado! Cole no WhatsApp ou Instagram para enviar:\n" + url);
+  }
+}
+
+carregarUltimoApk();
+</script>
+</body>
+</html>
